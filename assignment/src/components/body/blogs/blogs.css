@@ -1,0 +1,12 @@
+.blogdiv {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.heading {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: lighter;
+    color: #1e1e27;
+}

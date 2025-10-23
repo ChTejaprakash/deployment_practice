@@ -1,0 +1,21 @@
+.topmaindiv{
+    display: flex;
+    background-color: #1e1e27;
+    justify-content: space-around;
+    position: fixed;
+    width:100%;
+}
+.topright{
+    display: flex;
+    color:#b5aec4;
+    gap:35px;
+}
+.topleft{
+    color:#b5aec4;
+}
+.mid-p{
+    border:1px solid #b5aec4;
+    /* height:100%; */
+    margin:0;
+    padding:17px;
+}

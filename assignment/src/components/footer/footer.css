@@ -1,0 +1,23 @@
+.footmaindiv {
+    height: 20rem;
+    margin-top: 15rem;
+    background-color: whitesmoke;
+}
+
+.footdiv {
+    display: flex;
+    gap: 4rem;
+    width: fit-content;
+    margin-left: 15rem;
+
+}
+
+.footdata {
+    margin-top: 4rem;
+    height: fit-content;
+}
+
+.text {
+    margin-left: 15rem;
+    margin-top: 4rem;
+}
